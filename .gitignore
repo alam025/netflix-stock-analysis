@@ -1,0 +1,224 @@
+# ========================================
+# NETFLIX STOCK ANALYSIS - .gitignore
+# Protected Files & Python Artifacts
+# ========================================
+
+# Dataset Files (if containing sensitive/proprietary data)
+*.csv
+*.xlsx
+*.xls
+data/
+datasets/
+raw_data/
+processed_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+stock_env/
+.venv
+virtualenv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# IPython
+profile_default/
+ipython_config.py
+
+# IDE Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.spyderproject
+.spyproject
+.ropeproject
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+.nox/
+coverage.xml
+*.cover
+.cache
+nosetests.xml
+
+# Documentation
+docs/_build/
+site/
+_build/
+.doctrees/
+
+# Logs
+*.log
+logs/
+*.out
+*.err
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+tmp/
+temp/
+
+# Output Files
+outputs/
+results/
+figures/
+plots/
+charts/
+reports/
+
+# API Keys & Credentials
+.env
+.env.local
+.env.*.local
+config.ini
+secrets.yaml
+api_keys.txt
+credentials.json
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database/
+db/
+
+# Backup Files
+backups/
+*.backup
+*~
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder
+.spyderproject
+.spyproject
+
+# Rope
+.ropeproject
+
+# mkdocs
+/site
+
+# Models (if using ML models)
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+models/
+saved_models/
+checkpoints/
+
+# Large files
+*.zip
+*.tar
+*.tar.gz
+*.rar
