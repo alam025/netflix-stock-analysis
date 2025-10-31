@@ -1,0 +1,112 @@
+MIT License
+
+Copyright (c) 2025 Netflix Stock Analysis Project
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+FINANCIAL DATA & INVESTMENT DISCLAIMER
+================================================================================
+
+IMPORTANT: This software is for educational and research purposes only.
+
+Data Usage & Sources
+--------------------
+This analysis tool:
+* Uses publicly available historical stock data
+* Provides educational demonstrations of data analysis techniques
+* May utilize data from various financial APIs and sources
+* Does not provide real-time trading data
+
+Investment & Financial Advice Disclaimer
+----------------------------------------
+This software and its outputs:
+* DO NOT constitute financial, investment, or trading advice
+* Are NOT recommendations to buy, sell, or hold any securities
+* Should NOT be used as the sole basis for investment decisions
+* May contain historical data that does not predict future performance
+
+Users are responsible for:
+* Conducting their own due diligence and research
+* Consulting with qualified financial advisors
+* Understanding that past performance does not guarantee future results
+* Verifying all data and analysis before making investment decisions
+* Complying with all applicable securities laws and regulations
+
+Risk Warning
+------------
+* Stock market investments carry inherent risks
+* You may lose some or all of your invested capital
+* Market conditions can change rapidly and unpredictably
+* Technical analysis does not guarantee profitable outcomes
+
+Data Accuracy & Liability
+--------------------------
+The authors and contributors:
+* Make no guarantees about data accuracy or completeness
+* Disclaim all liability for investment losses
+* Assume no responsibility for errors or omissions in data
+* Provide no warranty for production financial use
+* Are not liable for any trading or investment decisions made using this tool
+
+Legal Compliance
+----------------
+Users must:
+* Comply with all applicable securities laws
+* Respect data provider terms of service
+* Obtain proper licenses for commercial use of data
+* Follow market data usage restrictions
+* Ensure compliance with local financial regulations
+
+Market Data Notice
+------------------
+* Historical market data is for educational purposes
+* Real-time data may require paid subscriptions
+* Market data redistribution may be restricted
+* Check data provider licenses before commercial use
+
+REGULATORY NOTICE: This tool is for educational and research purposes only. 
+Always consult with qualified financial professionals before making investment 
+decisions. The creators of this software are not financial advisors and provide 
+no investment recommendations.
+
+================================================================================
+DATA SOURCES ATTRIBUTION
+================================================================================
+
+This project may use data from various sources including but not limited to:
+* Yahoo Finance (yfinance)
+* Publicly available datasets
+* Financial data APIs
+
+Please respect the terms of service of all data providers and properly 
+attribute data sources in any derivative works.
+
+================================================================================
+ACADEMIC & RESEARCH USE
+================================================================================
+
+This tool is designed for:
+* Educational purposes in data science and finance courses
+* Research projects in quantitative analysis
+* Portfolio projects demonstrating technical skills
+* Learning data visualization and statistical analysis
+
+For academic use, please cite appropriately and follow your institution's 
+guidelines for financial data usage.
