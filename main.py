@@ -36,7 +36,7 @@ df.head()
 
 # In[ ]:
 
-
+# Add plotting configuration
 sns.set(rc={'figure.figsize':(10,5)})
 
 
