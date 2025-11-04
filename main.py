@@ -63,7 +63,7 @@ df.plot(y=['High','Close','Open'],title='Netflix Stock Prize')
 
 # In[ ]:
 
-
+# Add comprehensive date handling
 df = pd.read_csv(r"C:\Users\alamm\Downloads\Netflix.csv")
 
 # Ensure 'Date' column is parsed correctly
