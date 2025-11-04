@@ -42,7 +42,7 @@ sns.set(rc={'figure.figsize':(10,5)})
 
 # In[ ]:
 
-
+# Add date parsing and indexing
 # df['Date']=pd.to_datetime(df['Date'])
 df.set_index("Date",inplace=True)
 df.head()
