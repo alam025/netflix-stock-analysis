@@ -17,7 +17,9 @@ import plotly.express as px
 # In[ ]:
 
 
-df=pd.read_csv(r"C:\Users\alamm\Downloads\Netflix.csv")
+# Add data loading code
+df = pd.read_csv(r"C:\Users\alamm\Downloads\Netflix.csv")
+
 
 
 # In[ ]:
