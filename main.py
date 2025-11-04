@@ -50,7 +50,7 @@ df.head()
 
 # In[ ]:
 
-
+# Add volume analysis visualization
 sns.lineplot(x=df.index,y=df['Volume'],label='Volume')
 plt.title('Volume of stock versus time')
 
