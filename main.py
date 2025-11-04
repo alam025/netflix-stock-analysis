@@ -57,7 +57,7 @@ plt.title('Volume of stock versus time')
 
 # In[ ]:
 
-
+# Add price comparison plot
 df.plot(y=['High','Close','Open'],title='Netflix Stock Prize')
 
 
