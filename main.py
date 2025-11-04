@@ -23,7 +23,7 @@ df = pd.read_csv(r"C:\Users\alamm\Downloads\Netflix.csv")
 
 
 # In[ ]:
-
+# Add data preview commands
 
 df
 
